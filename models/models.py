@@ -26,7 +26,7 @@ class TestModel(models.Model):
     description = fields.Text()
     postcode = fields.Char()
     date_availabillity = fields.Date()
-    expected_price = fields.Float()
+    expected_price = fields.Float(required=True)
     selling_price = fields.Float()
     bedrooms = fields.Integer()
     living_area = fields.Integer()
@@ -36,9 +36,10 @@ class TestModel(models.Model):
     garden_area = fields.Integer()
     garden_orientation = fields.Selection(selection=[('north', 'North'),('south', 'South'),('east','East'),('west', 'West')])
 
+
     
     #AUTOMATIC FIELDS THAT ARE ALWAYS CREATED BY A MODULE
-    #----------------------LISTED ABOVE
+    #----------------------LISTED ABOVE --------------------
     #create_date
     #id
     #create_uid

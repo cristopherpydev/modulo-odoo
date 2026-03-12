@@ -1,6 +1,14 @@
 <odoo>
   <data>
     <!-- explicit list view definition -->
+    <record id="test_model_action" model="ir.actions.act_window">
+      <field name="name">Test de modelo</field> <!-- The name of the action. -->
+      <field name="res_model">test_model</field> <!-- The name of the model which the action applies to. -->
+      <field name="view_mode">list,form</field> <!-- Views that will be available. -->
+    </record>
+
+
+
 <!--
     <record model="ir.ui.view" id="cursoaeodoo.list">
       <field name="name">cursoaeodoo list</field>
